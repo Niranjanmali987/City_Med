@@ -1,0 +1,19 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[user]
+	name = karanjagtap07
+	email = karanjagtap102@gmail.com
+[gui]
+	wmstate = zoomed
+	geometry = 1109x563+452+192 447 475
+[remote "karanjagtap07"]
+	url = https://github.com/karanjagtap07/CityHealthCarePortal.git
+	fetch = +refs/heads/*:refs/remotes/karanjagtap07/*
+[branch "main"]
+	remote = karanjagtap07
+	merge = refs/heads/main
